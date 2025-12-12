@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Thuan ! 👋
 
-<!--
-**thuansama0/thuansama0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Aspiring Backend Developer** | Passionate about logic, data, and clean code.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack
+* **Languages:** Java, JavaScript (Node.js)
+* **Databases:** MongoDB, MySQL
+* **Engineering:** OOP, Clean Architecture, RESTful APIs, Testing (Unit/Integration)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Focus & Learning
+* **Node.js Deep Dive:** Building secure systems with API Authentication.
+* **Architecture:** Implementing **Clean Architecture** & **Use Cases** in real-world projects.
+* **Quality First:** Writing comprehensive Test Plans & Cases.
+
+### ⚡ Fun Fact
+* I’m a huge fan of **Vietnamese Rap** 🎤. To me, writing clean code is just like composing a track with good flow and rhythm.
+
+---
+📫 **Contact:** [Email](mailto:nguoichoi23@gmail.com) 
